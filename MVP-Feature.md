@@ -4,8 +4,11 @@ Mục tiêu của phiên bản **MVP (Minimum Viable Product)** là tập trung 
 Dựa trên phân tích use case và mô hình Impact–Effort Matrix, nhóm xác định **04 tính năng trọng tâm** cần có trong lần ra mắt đầu tiên.
 
 ---
-<img width="1483" height="833" alt="image" src="https://github.com/user-attachments/assets/c50f47f0-a0b0-434e-a6bf-160c9923a321" />
-
+<p align="center">
+  <img width="1483" height="833" alt="image" src="https://github.com/user-attachments/assets/c50f47f0-a0b0-434e-a6bf-160c9923a321" />
+  <br>
+  <em>Ma trận Impact–Effort thể hiện mức độ quan trọng và độ phức tạp của các tính năng trong MedicineTMDT.</em>
+</p>
 
 ## 4.1 Tra cứu Tương tác Thuốc (Drug Interaction Lookup)
 
