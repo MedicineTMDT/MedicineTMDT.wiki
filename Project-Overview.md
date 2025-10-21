@@ -1,52 +1,65 @@
 # 🧩 Project Overview
 
-## 1️⃣ Background
-In Vietnam, the use of **non-prescription drugs** accounts for a very high percentage — studies show that nearly **88% of people** use medicines without doctor supervision.  
-This situation leads to several serious consequences such as:
+## 🩺 1. Background
+Hiện nay tại Việt Nam, việc sử dụng **thuốc không kê đơn** đang chiếm tỉ lệ rất cao — ước tính có đến **88% người dân** tự ý sử dụng thuốc mà không có sự hướng dẫn của bác sĩ.  
+Tình trạng này dẫn đến nhiều hệ lụy nghiêm trọng như:
 
-- **Antibiotic Resistance:**  
-  Around 40% of bacterial infections in Vietnam show antibiotic resistance, caused by overuse or misuse of drugs.  
-  Without proper control, this could result in a future where common infections become untreatable.
+- **Kháng kháng sinh:**  
+  Tỉ lệ kháng kháng sinh tại Việt Nam hiện ở mức khoảng **40%**, chủ yếu do việc sử dụng thuốc sai liều hoặc lạm dụng thuốc.  
+  Điều này làm giảm hiệu quả điều trị và đe dọa sức khỏe cộng đồng trong tương lai.
 
-- **Drug Interactions:**  
-  Using multiple drugs simultaneously without proper guidance may cause harmful or even fatal reactions.  
-  These interactions are often not clearly understood by patients or untrained pharmacists.
+- **Phản ứng thuốc:**  
+  Việc sử dụng nhiều loại thuốc cùng lúc có thể gây ra phản ứng tương tác nguy hiểm, ảnh hưởng đến quá trình điều trị, thậm chí có thể dẫn đến tử vong nếu không được kiểm soát đúng cách.
 
-This creates an urgent need for a **software platform** that provides verified information about drugs, active ingredients, and their interactions — accessible both to healthcare professionals and the public.
-
----
-
-## 2️⃣ Phase 1 — Foundation Development
-In the first stage, the project focuses on:
-- **Drug Search:**  
-  Allowing users to search for drugs available in the Vietnamese market, including details such as price, ingredients, manufacturer, and usage.
-- **Drug Interaction Information:**  
-  Providing warnings and explanations about drug interactions and reactions, supported by official sources from the **Vietnamese Ministry of Health** and international databases like **Drugs.com**.
-
-### 🔍 References
-- *Cơ sở dữ liệu tương tác thuốc – Bộ Y Tế*  
-- *Dược Thư Quốc Gia Việt Nam 2022 – Tương tác thuốc*  
-- *Drugs.com – Prescription Drug Information*
+Trong khi đó, các hệ thống tra cứu thuốc hiện có ở Việt Nam còn **hạn chế về dữ liệu**, chủ yếu tập trung vào hoạt chất trong nước và chưa hỗ trợ cảnh báo phản ứng thuốc một cách toàn diện như các trang quốc tế (ví dụ: *Drugs.com*).  
+Điều này đặt ra nhu cầu cấp thiết về một **nền tảng phần mềm tra cứu y dược hiện đại, dễ dùng và đáng tin cậy**.
 
 ---
 
-## 3️⃣ Phase 2 — Community Expansion
-In the second phase, the project aims to build a **medical community platform**, allowing users to:
-- Post and share **articles** on medical topics and diseases.  
-- Discuss **treatment guidelines**, **new studies**, and **personal experiences**.  
-- Follow other users, receive **personalized recommendations**, and learn through curated content.  
+## 💡 2. Giới thiệu về dự án
+**MedicineTMDT** là một dự án phần mềm được thực hiện trong khuôn khổ **đồ án tốt nghiệp**, với mục tiêu hỗ trợ người dùng **tra cứu thông tin về thuốc và các tương tác thuốc một cách an toàn và hiệu quả**.  
+Dự án được phát triển bởi nhóm gồm 4 thành viên:
 
-This system will promote collaboration and knowledge exchange — inspired by community models such as **Stack Overflow** and **Reddit**.
+- **Lương Thanh Tùng**  
+- **Bùi Thanh Tùng**  
+- **Huỳnh Ngọc Minh**  
+- **Nguyễn Tuấn Đạt**
 
----
-
-## 4️⃣ Objectives
-- Provide accurate, verified, and accessible medical information.
-- Support doctors, pharmacists, and patients in safe drug use.
-- Build a community-driven platform for learning and research.
-- Contribute to the development of Vietnam’s healthcare technology ecosystem.
+Nhóm mong muốn xây dựng một nền tảng giúp **cộng đồng y dược** và **người dân** dễ dàng tiếp cận tri thức y học thông qua công nghệ, góp phần nâng cao nhận thức và an toàn trong việc sử dụng thuốc.
 
 ---
 
-## 5️⃣ Future Vision
-MedicineTMDT aims to become a **trusted digital companion** for healthcare professionals and the public — integrating technology, research, and human knowledge into one accessible system.
+## ⚙️ 3. Mô tả sản phẩm
+Sản phẩm của nhóm hướng đến việc xây dựng một **hệ thống thông minh về tra cứu y dược**, với các chức năng chính sau:
+
+- 🔎 **Tra cứu thuốc:**  
+  Cung cấp thông tin chi tiết về các loại thuốc trong thị trường Việt Nam, bao gồm giá bán, thành phần, công ty sản xuất, cách sử dụng, chống chỉ định, và hướng dẫn liều lượng.
+
+- ⚠️ **Phát hiện và cảnh báo tương tác thuốc:**  
+  Phân tích và cảnh báo nguy cơ phản ứng khi người dùng kết hợp nhiều loại thuốc có hoạt chất tương tác lẫn nhau, giúp hạn chế nguy cơ ngộ độc và phản ứng phụ.
+
+- 🧠 **Tra cứu thông tin bệnh:**  
+  Cho phép người dùng tìm kiếm thông tin về các bệnh lý phổ biến, triệu chứng, phác đồ điều trị, và các loại thuốc thường được sử dụng cho từng bệnh.
+
+- 🌐 **Cộng đồng y dược (giai đoạn 2):**  
+  Phát triển thêm hệ thống trao đổi bài viết, nghiên cứu, và kinh nghiệm thực tế từ các y bác sĩ, dược sĩ — tạo thành một **cộng đồng y dược mở**, tương tự mô hình **Stack Overflow** hoặc **Reddit**.
+
+---
+
+## 🎯 4. Mục tiêu và kết quả mong đợi
+
+### 🎯 Mục tiêu:
+- Xây dựng một **nền tảng tra cứu thuốc thông minh**, có thể cung cấp thông tin **chính xác, đầy đủ và cập nhật**.
+- Hỗ trợ người dùng phát hiện và phòng tránh các **tương tác thuốc nguy hiểm**.
+- Tạo nên **một cộng đồng chia sẻ tri thức y học**, nơi các chuyên gia và người học có thể trao đổi, nghiên cứu và đóng góp nội dung.
+- Góp phần **nâng cao nhận thức cộng đồng** trong việc sử dụng thuốc an toàn và khoa học.
+
+### ✅ Kết quả mong đợi:
+- Hệ thống có thể tra cứu được **các loại thuốc trong và ngoài nước**, cùng với dữ liệu hoạt chất và phản ứng tương tác.  
+- Cung cấp **giao diện thân thiện**, dễ sử dụng cho cả người dân và nhân viên y tế.  
+- Hình thành **kho tri thức y học số**, phục vụ việc học tập, nghiên cứu và chăm sóc sức khỏe.  
+- Là tiền đề cho việc **mở rộng ứng dụng thực tế** trong tương lai như hỗ trợ bác sĩ kê đơn hoặc xây dựng lộ trình điều trị cá nhân hóa.
+
+---
+
+> 🌱 *MedicineTMDT không chỉ là một dự án công nghệ, mà còn là bước đầu tiên hướng tới mục tiêu giúp cộng đồng tiếp cận tri thức y học một cách dễ dàng, chính xác và an toàn hơn.*
