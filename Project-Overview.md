@@ -25,7 +25,7 @@ Dự án được phát triển bởi nhóm gồm 4 thành viên:
 - **Huỳnh Ngọc Minh**  
 - **Nguyễn Tuấn Đạt**
 
-Nhóm mong muốn xây dựng một nền tảng giúp **cộng đồng y dược** và **người dân** dễ dàng tiếp cận tri thức y học thông qua công nghệ, góp phần nâng cao nhận thức và an toàn trong việc sử dụng thuốc.
+Nhóm mong muốn xây dựng một nền tảng giúp **cộng đồng y dược** tiếp cận tri thức y học thông qua công nghệ, góp phần nâng cao nhận thức và an toàn trong việc sử dụng thuốc.
 
 ---
 
@@ -41,9 +41,8 @@ Sản phẩm của nhóm hướng đến việc xây dựng một **hệ thống
 - 🧠 **Tra cứu thông tin bệnh:**  
   Cho phép người dùng tìm kiếm thông tin về các bệnh lý phổ biến, triệu chứng, phác đồ điều trị, và các loại thuốc thường được sử dụng cho từng bệnh.
 
-- 🌐 **Cộng đồng y dược (giai đoạn 2):**  
-  Phát triển thêm hệ thống trao đổi bài viết, nghiên cứu, và kinh nghiệm thực tế từ các y bác sĩ, dược sĩ — tạo thành một **cộng đồng y dược mở**, tương tự mô hình **Stack Overflow** hoặc **Reddit**.
-
+- 🌐 **Cộng đồng y dược:**  
+  Phát triển thêm hệ thống trao đổi bài viết, nghiên cứu, và kinh nghiệm thực tế từ các y bác sĩ, dược sĩ — tạo thành một **cộng đồng y dược mở**
 ---
 
 ## 🎯 4. Mục tiêu và kết quả mong đợi
