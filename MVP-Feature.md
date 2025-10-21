@@ -4,6 +4,8 @@ Mục tiêu của phiên bản **MVP (Minimum Viable Product)** là tập trung 
 Dựa trên phân tích use case và mô hình Impact–Effort Matrix, nhóm xác định **04 tính năng trọng tâm** cần có trong lần ra mắt đầu tiên.
 
 ---
+<img width="1483" height="833" alt="image" src="https://github.com/user-attachments/assets/c50f47f0-a0b0-434e-a6bf-160c9923a321" />
+
 
 ## 4.1 Tra cứu Tương tác Thuốc (Drug Interaction Lookup)
 
