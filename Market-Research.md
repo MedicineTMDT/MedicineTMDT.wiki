@@ -3,7 +3,20 @@
 ## 1️⃣ Tổng quan thị trường
 Nhu cầu tra cứu thuốc và dược liệu tại Việt Nam ngày càng tăng khi người dân có xu hướng **tự tìm hiểu thông tin thuốc trước khi sử dụng**.  
 Tuy nhiên, các nền tảng hiện có vẫn còn phân tán: trang thì chuyên về **thông tin thương mại**, trang khác tập trung **tương tác thuốc**, nhưng **chưa có hệ thống nào tích hợp đầy đủ và thân thiện với người dùng phổ thông**.
-<img width="1707" height="1069" alt="image" src="https://github.com/user-attachments/assets/2d8b129e-0534-443f-bcf0-cd09b34c6b59" />
+<div style="display: flex; justify-content: center; align-items: center; margin: 20px 0;">
+  <img 
+    src="https://github.com/user-attachments/assets/2d8b129e-0534-443f-bcf0-cd09b34c6b59" 
+    alt="Medicine Feature Table" 
+    style="
+      width: 80%; 
+      max-width: 1000px; 
+      border-radius: 8px; 
+      border: 1px solid #ccc; 
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+      object-fit: contain;
+    "
+  />
+</div>
 ---
 
 ## 2️⃣ Đối thủ cạnh tranh chính
