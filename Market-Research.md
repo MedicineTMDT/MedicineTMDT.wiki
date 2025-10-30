@@ -5,7 +5,7 @@ Nhu cầu tra cứu thuốc và dược liệu tại Việt Nam ngày càng tăn
 Tuy nhiên, các nền tảng hiện có vẫn còn phân tán: trang thì chuyên về **thông tin thương mại**, trang khác tập trung **tương tác thuốc**, nhưng **chưa có hệ thống nào tích hợp đầy đủ và thân thiện với người dùng phổ thông**.
 <div style="display: flex; justify-content: center; align-items: center; margin: 20px 0;">
   <img 
-    src="https://github.com/user-attachments/assets/2d8b129e-0534-443f-bcf0-cd09b34c6b59" 
+    src="https://github.com/user-attachments/assets/bc69a720-55a4-47a0-8328-bdfdc007f8b6"
     alt="Medicine Feature Table" 
     style="
       width: 80%; 
